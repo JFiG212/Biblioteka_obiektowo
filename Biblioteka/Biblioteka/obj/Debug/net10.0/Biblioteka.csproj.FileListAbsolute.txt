@@ -1,0 +1,16 @@
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\Biblioteka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\Biblioteka.AssemblyInfoInputs.cache
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\Biblioteka.AssemblyInfo.cs
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\Biblioteka.csproj.CoreCompileInputs.cache
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\bin\Debug\net10.0\Biblioteka.exe
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\bin\Debug\net10.0\Biblioteka.deps.json
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\bin\Debug\net10.0\Biblioteka.runtimeconfig.json
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\bin\Debug\net10.0\Biblioteka.dll
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\bin\Debug\net10.0\Biblioteka.pdb
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\Biblioteka.dll
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\refint\Biblioteka.dll
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\Biblioteka.pdb
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\Biblioteka.genruntimeconfig.cache
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\ref\Biblioteka.dll
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\Biblioteka.csproj.Up2Date
+C:\Users\Techinkum\source\repos\Biblioteka\Biblioteka\obj\Debug\net10.0\Biblioteka.sourcelink.json
